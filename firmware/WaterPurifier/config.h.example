@@ -1,0 +1,5 @@
+#pragma once
+// 复制本文件为同目录下的 config.h，填入你的 WiFi 信息后再编译。
+// config.h 已被 .gitignore 排除，不会被提交。
+#define WIFI_SSID     "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"

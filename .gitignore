@@ -1,0 +1,13 @@
+# 本地 WiFi 凭据（模板见 config.h.example）
+firmware/WaterPurifier/config.h
+
+# macOS / 编辑器
+.DS_Store
+.vscode/
+.idea/
+
+# 编译产物
+build/
+*.bin
+*.elf
+*.map
