@@ -9,11 +9,11 @@
 [![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-sketch-00979D?logo=arduino&logoColor=white)](#7-快速开始)
 [![MQTT](https://img.shields.io/badge/MQTT-PubSubClient-660066?logo=mqtt&logoColor=white)](https://github.com/knolleary/pubsubclient)
 [![Hardware](https://img.shields.io/badge/Hardware-MCP23017_%2B_20x4_LCD-1f6feb)](#10-硬件部署与安全)
-[![License](https://img.shields.io/badge/License-none_declared-lightgrey)](#12-引用许可与致谢)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **项目类型**：便携式、可反冲洗净水器的固件；仓库内另附中国专利申请 202410859099.4 的受理通知书（[Invention.png](Invention.png)）
 >
-> **作者**：仓库内没有记录——既无 `LICENSE`、`AUTHORS`，也没有 git 元数据
+> **作者**：宓孝同（Xiaotong Mi），[LICENSE](LICENSE) 中的版权持有人
 >
 > **硬件**：NodeMCU ESP8266（ESP-12E）/ MCP23017 I²C 扩展芯片 / 20×4 PCF8574 LCD / AHT10 / 模拟 TDS 探头 / 脉冲输出流量计
 
@@ -153,6 +153,7 @@ LCD 第 0 行：`flowRate`、当前阶段已运行秒数、第 19 列的信号�
 WaterPurifier/
 ├── README.md                       英文版（默认）
 ├── README.zh-CN.md                 本文件（中文版）
+├── LICENSE                         MIT
 ├── .gitignore                      忽略 config.h、macOS/编辑器文件与编译产物
 ├── Invention.png                   申请号 202410859099.4 的受理通知书
 ├── docs/
@@ -387,7 +388,7 @@ gcc -std=c11 -Wall -Wextra -o /tmp/waterpurifier-error experiments/fault-protect
 
 ### 许可
 
-**本仓库没有 `LICENSE` 文件，任何源文件里也没有声明许可证。** 在没有明确许可的情况下适用默认版权规则：代码可以被阅读，但仓库本身并未授予复用、修改与再分发的权利。需要许可的人应当向版权持有人取得授权。上述专利申请与本代码的著作权许可属于两件不同的事。
+本项目以 **MIT 许可证**发布，版权归宓孝同（Xiaotong Mi）所有（2026），详见 [LICENSE](LICENSE)。该许可覆盖本固件与 `experiments/` 下的两段原型程序。上述专利申请是另一项权利：MIT 只授予本代码的著作权许可，不构成专利许可，也不覆盖任何第三方硬件设计、厂商库或该申请文件本身。
 
 ### 致谢
 

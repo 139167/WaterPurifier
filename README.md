@@ -9,11 +9,11 @@ Pump, drain and de-aeration sequencing with TDS / temperature monitoring, a 20×
 [![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-sketch-00979D?logo=arduino&logoColor=white)](#7-quick-start)
 [![MQTT](https://img.shields.io/badge/MQTT-PubSubClient-660066?logo=mqtt&logoColor=white)](https://github.com/knolleary/pubsubclient)
 [![Hardware](https://img.shields.io/badge/Hardware-MCP23017_%2B_20x4_LCD-1f6feb)](#10-hardware-deployment-and-security)
-[![License](https://img.shields.io/badge/License-none_declared-lightgrey)](#12-citation-license-and-acknowledgements)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **Project type**: firmware for a portable, backwash-capable water purifier; the repository also carries the CNIPA filing receipt for application 202410859099.4 ([Invention.png](Invention.png))
 >
-> **Author**: not recorded in the repository — no `LICENSE`, `AUTHORS` or git metadata
+> **Author**: Xiaotong Mi (宓孝同), copyright holder in [LICENSE](LICENSE)
 >
 > **Hardware**: NodeMCU ESP8266 (ESP-12E) / MCP23017 I²C expander / 20×4 PCF8574 LCD / AHT10 / analogue TDS probe / pulse-output flow sensor
 
@@ -153,6 +153,7 @@ The demo `main()` feeds `flow_ratio = 1.8`, `tds_turbid = 200`, `tds_base = 100`
 WaterPurifier/
 ├── README.md                       English (this file)
 ├── README.zh-CN.md                 Chinese
+├── LICENSE                         MIT
 ├── .gitignore                      config.h, macOS/editor files, build artefacts
 ├── Invention.png                   CNIPA filing receipt, application 202410859099.4
 ├── docs/
@@ -387,7 +388,7 @@ The repository ships no `CITATION.cff` and no publication. The only citable iden
 
 ### License
 
-**There is no `LICENSE` file in this repository, and no license is declared in any source file.** Without an explicit license, default copyright rules apply: the code may be read, but reuse, modification and redistribution are not granted by the repository itself. Anyone who needs a license must obtain it from the copyright holder. The patent application above is separate from any copyright license for this code.
+Released under the **MIT License**, Copyright (c) 2026 Xiaotong Mi (宓孝同); see [LICENSE](LICENSE). The license covers this firmware and the two prototypes in `experiments/`. The patent application above is a separate right: the MIT license grants copyright permission for this code, not a patent licence, and does not cover any third-party hardware design, vendor library or the filing itself.
 
 ### Acknowledgements
 
