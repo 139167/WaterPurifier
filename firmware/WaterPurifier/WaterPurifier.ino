@@ -60,8 +60,6 @@ enum WiFiConnState {
   WIFI_FAIL
 };
 
-// const char* ssid = "ls-2017";
-// const char* password = "ls64053031";
 String ssid = WIFI_SSID;
 String password = WIFI_PASSWORD;
 const char* mqtt_server = "broker-cn.emqx.io"; // broker-cn.emqx.io www.mqtt-dashboard.com
